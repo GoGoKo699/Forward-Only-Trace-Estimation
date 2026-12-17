@@ -1,0 +1,27 @@
+# Forward-Only Trace Estimation
+
+> Research and self-directed learning on estimating the magnitude of the normalized trace of an arbitrary fixed unknown d-dimensional unitary with ordinary coherent forward queries, without inverse or controlled unknown-unitary access.
+
+The main theorem is an additive-error (epsilon), constant-success query bound O(min(epsilon^-2, sqrt(d)/epsilon)). A complementary adaptive bound is O((d/sqrt(epsilon)+1/epsilon) log^2(2d/epsilon)) for epsilon <= 1/16. The reduction uses a full exterior state and known routing, so eigenvalue multiplicities are retained and any ordinary-forward diagonal spectral algorithm lifts with unchanged query count. The fine branch requires O(d log d) clean coherent workspace; known gate costs are separate. Neither generic amplitude estimation nor exact fine-precision optimality is claimed.
+
+## Science
+- [Overview](science/README.md)
+- [Model and theorems](science/MODEL.md)
+- [Exact diagonal reduction](science/DIAGONAL_REDUCTION.md)
+- [Debiased sine-clock trace estimator](science/TRACE_ESTIMATOR.md)
+- [Resource account](science/RESOURCE_ACCOUNT.md)
+- [Adaptive coarse-to-fine theorem](science/COARSE_TO_FINE.md)
+- [Literature scope and lower bounds](science/LIMITATIONS.md)
+
+## Learning
+- [Learning route](learning/README.md)
+- [Anchor bridge](learning/CHILDS_BRIDGE.md)
+- [Exactly 30 milestones](learning/MILESTONES.md)
+- [Worked examples](learning/WORKED_EXAMPLES.md)
+
+## Verification and references
+- [Verification guide](verification/README.md)
+- [Baseline verifier](verification/check_results.py)
+- [Adaptive verifier](verification/check_coarse_to_fine.py)
+- [Related work](references/RELATED_WORK.md)
+- [Bibliography](references/references.bib)
