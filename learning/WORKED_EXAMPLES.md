@@ -137,7 +137,7 @@ After invoking U once on the first slot, the return amplitude is
 
 ```math
 \langle \Phi_2|(U\otimes I)|\Phi_2\rangle
-=\frac{\operatorname{Tr}U}{2}.
+=\frac{\mathrm{Tr}U}{2}.
 ```
 
 The equality holds in the computational basis regardless of U's eigenbasis. Projecting onto the original known state gives a Bernoulli success with probability p = 3/4.

@@ -5,7 +5,7 @@ How accurately can we estimate a global spectral statistic of an arbitrary unkno
 For a fixed unknown unitary $`U`$ of known dimension $`d`$, the target is its normalized trace magnitude,
 
 ```math
-\tau(U)=\frac{|\operatorname{Tr}U|}{d}.
+\tau(U)=\frac{|\mathrm{Tr}U|}{d}.
 ```
 
 The only unknown-operation access is an ordinary coherent forward call to $`U`$. Known gates, clean workspace, measurements and feed-forward are accounted for separately. The target is invariant under global phase, which the oracle cannot reveal.

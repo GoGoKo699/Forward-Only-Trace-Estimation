@@ -6,7 +6,7 @@ Choose the known computational basis of the logical register and prepare
 
 ```math
 |A_d\rangle=\frac1{\sqrt{d!}}
-    \sum_{\pi\in S_d}\operatorname{sgn}(\pi)
+    \sum_{\pi\in S_d}\mathrm{sgn}(\pi)
         |\pi(0)\rangle\otimes\cdots\otimes|\pi(d-1)\rangle.
 ```
 
@@ -22,7 +22,7 @@ Fix an arbitrary orthonormal eigenbasis $`|v_i\rangle`$ for $`U`$, with eigenval
 
 ```math
 |A_d\rangle=\frac1{\sqrt{d!}}
-    \sum_{\pi\in S_d}\operatorname{sgn}(\pi)
+    \sum_{\pi\in S_d}\mathrm{sgn}(\pi)
         |v_{\pi(0)}\rangle\otimes\cdots\otimes|v_{\pi(d-1)}\rangle.
 ```
 
@@ -57,7 +57,7 @@ R(I_J\otimes U_0)R\,
 By linearity, the effect on the logical query register is exactly the diagonal oracle
 
 ```math
-D_\pi=\operatorname{diag}(\lambda_{\pi(0)},\ldots,
+D_\pi=\mathrm{diag}(\lambda_{\pi(0)},\ldots,
                                    \lambda_{\pi(d-1)}).
 ```
 
@@ -71,7 +71,7 @@ For example, if there are no intermediate measurements, the joint state of data 
 
 ```math
 \frac1{\sqrt{d!}}\sum_{\pi\in S_d}
-     \operatorname{sgn}(\pi)|v_\pi\rangle
+     \mathrm{sgn}(\pi)|v_\pi\rangle
              \otimes |\psi_{D_\pi}\rangle.
 ```
 

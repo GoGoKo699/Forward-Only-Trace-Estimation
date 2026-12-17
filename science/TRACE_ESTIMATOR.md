@@ -95,7 +95,7 @@ The noiseless contribution one is the reference slot itself. For every fixed ass
 
 ```math
 s_\pi=\mathbb E[\widehat s\mid\pi]
- =e^{-i\theta_{\pi(0)}}\frac{\operatorname{Tr}U}{d}.
+ =e^{-i\theta_{\pi(0)}}\frac{\mathrm{Tr}U}{d}.
 ```
 
 Every eigenvector, including those with repeated eigenvalues, occurs once in this sum. There is no random omission or oversampling of an eigenvalue multiplicity. Conditional independence and centering imply the exact mean-square identity
