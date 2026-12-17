@@ -5,7 +5,7 @@
 Let $`U`$ be a fixed unknown unitary on a known $`d`$-dimensional Hilbert space $`\mathcal H`$. The task is to return a real number approximating the observable quantity
 
 ```math
-\tau(U)=\frac{|\operatorname{Tr}U|}{d}\in[0,1].
+\tau(U)=\frac{|\mathrm{Tr}U|}{d}\in[0,1].
 ```
 
 Only ordinary, noiseless, coherent forward calls to $`U`$ on one $`\mathcal H`$ register are supplied. The same channel is called throughout the run. Known operations, clean registers, measurements, classical processing and feed-forward are allowed and charged separately. A call can act on a register entangled with other registers. The algorithm may use known controlled SWAP operations to choose which data to send through the supplied oracle, but every branch incurs an ordinary oracle call. There is no supplied inverse, controlled unknown unitary, eigenbasis, eigenphase gap, quantum RAM, or unknown-state preparation oracle.

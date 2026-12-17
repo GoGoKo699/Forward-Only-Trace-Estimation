@@ -3,7 +3,7 @@
 The statement established in this project is specific to **normalized trace magnitude** of an arbitrary unknown finite-dimensional unitary, with ordinary forward queries and clean work registers:
 
 ```math
-\tau(U)=\frac{|\operatorname{Tr}(U)|}{d},\qquad
+\tau(U)=\frac{|\mathrm{Tr}(U)|}{d},\qquad
 Q_{\mathrm{forward}}(\tau,\epsilon)
 =O\!\left(\min\left\{\epsilon^{-2},\frac{\sqrt d}{\epsilon}\right\}\right).
 ```

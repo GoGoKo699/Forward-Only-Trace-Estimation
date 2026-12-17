@@ -285,8 +285,8 @@ a product of known phase rotations on the clock bits. A conservative
 total known-gate bound is
 
 ```math
-O\!\left(d^2\,\operatorname{polylog}(d)
-     + Q\,\operatorname{polylog}(d/\varepsilon)\right)
+O\!\left(d^2\,\mathrm{polylog}(d)
+     + Q\,\mathrm{polylog}(d/\varepsilon)\right)
 ```
 
 in the arbitrary known-rotation model, where `Q` is the total forward-call
